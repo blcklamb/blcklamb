@@ -2,7 +2,7 @@
 <!-- pokeailday-pet:mac 2fc0fce2-eaaf-4d3b-aa12-5c3c85204de0 -->
 <div align="center">
 <a href="https://pokeailday.com/#github-pet">
-  <img src="./pokeailday-pet.gif" alt="PokeAIlday에서 키우는 내 대표 펫" width="640" />
+  <img src="https://raw.githubusercontent.com/blcklamb/blcklamb/refs/heads/pokeailday/pokeailday-pet.gif" alt="PokeAIlday에서 키우는 내 대표 펫" width="640" />
 </a>
 </div>
 <!-- pokeailday-pet:end -->
